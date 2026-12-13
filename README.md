@@ -1,4 +1,3 @@
-
 # Hi, I'm HeroTheGreat
 
 **Aspiring Cloud Security Engineer | Self-directed, hands-on training in AWS, Linux, and Terraform**
@@ -19,22 +18,24 @@ I don't just complete tutorials. Every milestone includes a queue of deliberatel
 
 **Systems & Networking:** Linux (Debian-based) · Bash · SSH hardening · DNS/DHCP/ARP fundamentals · VPC routing · Reachability Analyzer · Cisco Packet Tracer
 
-**Security Fundamentals:** IAM least-privilege and MFA enforcement · CloudTrail log analysis · S3 bucket policy design · Network segmentation (public/private subnets, NACLs, security groups) · Threat modelling · SSH key auth & hardening · Security incident diagnostics · AWS cost estimation
+**Security Fundamentals:** IAM least-privilege and MFA enforcement · CloudTrail log analysis · S3 bucket policy design · Network segmentation (public/private subnets, NACLs, security groups) · Threat modelling · SSH key auth & hardening · Security incident diagnostics · AWS cost estimation and credit-aware budget checks
 
-**In Progress:** Python/boto3 (Security Group audit and CloudTrail investigation scripts) · AWS Cloud Practitioner (CLF-C02) and CompTIA Security+ as foundational study
+**In Progress:** Python/boto3 (Security Group audit, CloudTrail investigation and budget-status scripts) · AWS Cloud Practitioner (CLF-C02) and CompTIA Security+ as foundational study
 
 ---
 
 ## Currently Learning
 
-- Deeper Terraform patterns (parameterized configs, remote state)
+- Deeper Terraform patterns (parameterized configs; S3 remote state, now set up for Project 03)
 - Python/boto3 for automating AWS checks
-- **Project 03: Secure VPC + Threat Model** (threat model v1 written; full VPC build next)
+- **Project 03: Secure VPC + Threat Model** (threat model written; Terraform stack with VPC, NAT, security groups, NACLs and remote state written and plan-validated; apply and break/fix drills next)
 - AWS Cloud Practitioner (CLF-C02) material as foundational study
 
 ---
 
 ## Featured Work
+
+**Project 03 Stack + Cost Visibility (Week 11, in progress):** Combined the Week 9 VPC and the Week 10 security groups into one Terraform stack with encrypted, versioned S3 remote state, and wrote new NACLs designed around the NAT path. Validated with `plan`, not yet applied. Also found that a zero-spend budget with credits included reported no spend while real spend accrued, and wrote a boto3 script that flags credit-hiding budgets and alerts on a threshold. [Stack](https://github.com/olabodedanielogooluwa-collab/cloud-security-portfolio/tree/main/project-03/terraform) · [Week 11 notes](https://github.com/olabodedanielogooluwa-collab/cloud-security-portfolio/tree/main/week-11)
 
 **Security Groups, NACLs + Threat Model (Week 10):** Built a two-tier Security Group design and a custom NACL in Terraform, then tested them from outside. Found that Reachability Analyzer checks one direction at a time: a forward test still said "reachable" while the NACL's reply rule was missing, and only a reverse-path test caught it. Wrote a boto3 script that flags internet-open Security Group rules, used it to catch a deliberate SSH exposure, and investigated CloudTrail for unknown IPs. Turned the findings into a ranked threat model. Biggest finding: not in the firewall rules at all, but a Week 7 server I had forgotten about, public and running for about 110 days, surfaced by an inventory check. [Read the writeup](https://github.com/olabodedanielogooluwa-collab/cloud-security-portfolio/tree/main/week-10) · [Threat model](https://github.com/olabodedanielogooluwa-collab/cloud-security-portfolio/blob/main/project-03/threat-model.md)
 
@@ -54,6 +55,8 @@ I don't just complete tutorials. Every milestone includes a queue of deliberatel
 
 I document everything as I go: runbooks with what broke, how I diagnosed it, and what I'd do differently. The goal isn't to look finished; it's to make the reasoning visible.
 
+I use Claude (Anthropic) as a study partner: it explains concepts, drafts code and reviews my work. I predict the result before running anything, run every command on my own AWS account, explain why it behaved that way, and make my own edits. The decisions, debugging, verification and write-ups are mine.
+
 ---
 
 ## Open to
@@ -61,17 +64,3 @@ I document everything as I go: runbooks with what broke, how I diagnosed it, and
 Junior Cloud Security Engineer roles · Cloud Support · DevOps-adjacent security work
 
 📍 Nigeria 🐦 Writing on X: [@HeroTGreat](https://x.com/iam_HeroTGreat)
-<!--
-**olabodedanielogooluwa-collab/olabodedanielogooluwa-collab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
