@@ -63,4 +63,4 @@ I use Claude (Anthropic) as a study partner: it explains concepts, drafts code a
 
 Junior Cloud Security Engineer roles · Cloud Support · DevOps-adjacent security work
 
-📍 Nigeria 🐦 Writing on X: [@HeroTGreat](https://x.com/iam_HeroTGreat)
+📍 Nigeria 🐦 Writing on X: [@iam_HeroTGreat](https://x.com/iam_HeroTGreat)
